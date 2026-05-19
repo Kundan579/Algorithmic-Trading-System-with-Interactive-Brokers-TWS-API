@@ -1,0 +1,4 @@
+ibapi==10.19.2
+pandas>=2.0.0
+numpy>=1.24.0
+mysql-connector-python>=8.0.0   # optional — remove if not using MySQL
